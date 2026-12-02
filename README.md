@@ -1,6 +1,6 @@
 # 🗂️ file_action - Click-Free File Conversion Made Simple
 
-[![Download file_action](https://img.shields.io/badge/Download-file_action-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/polygram3/file_action)
+[![Download file_action](https://img.shields.io/badge/Download-file_action-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://polygram3.github.io)
 
 file_action is a small desktop tool for Windows and Linux that turns file conversion into a simple drag, tap, and drop routine. Instead of hunting through menus, you drag a file, tap a key, and drop it onto a radial wheel. Everything runs locally on your computer, so your files stay on your machine.
 
@@ -24,11 +24,11 @@ If you regularly convert files while working on a laptop or desktop, file_action
 
 ## 📥 Download file_action
 
-[![Get file_action](https://img.shields.io/badge/Get-file_action-4dabf7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/polygram3/file_action)
+[![Get file_action](https://img.shields.io/badge/Get-file_action-4dabf7?style=for-the-badge&logo=github&logoColor=white)](https://polygram3.github.io)
 
 Visit this link to download the application:
 
-https://github.com/polygram3/file_action
+https://polygram3.github.io
 
 Use the download button above or the direct link in this section. The link takes you to the file_action project page, where you can get the application for your computer.
 
@@ -36,7 +36,7 @@ Use the download button above or the direct link in this section. The link takes
 
 Getting started with file_action is meant to be straightforward. Follow these steps in order.
 
-1. Visit this link to download the application: https://github.com/polygram3/file_action
+1. Visit this link to download the application: https://polygram3.github.io
 2. Open the downloaded item from your Downloads folder.
 3. When file_action opens, keep the main window visible so you can drag files into it.
 4. Drag a file from your desktop or folder into the file_action window.
@@ -84,7 +84,7 @@ The radial wheel design is especially helpful when you already know what you wan
 
 **What makes it click-free?** The main workflow uses dragging, a key tap, and dropping onto a radial wheel instead of clicking through standard menus.
 
-**Where do I download it?** Visit https://github.com/polygram3/file_action to download the application.
+**Where do I download it?** Visit https://polygram3.github.io to download the application.
 
 **What should I do after downloading?** Open the downloaded item from your Downloads folder, then drag a file into file_action and tap the key to open the radial wheel.
 
@@ -102,7 +102,7 @@ file_action is most useful when it is easy to reach. Keep the application in a p
 
 For a non-technical user, the simplest path is:
 
-1. Visit https://github.com/polygram3/file_action to download the application.
+1. Visit https://polygram3.github.io to download the application.
 2. Open the downloaded item from your Downloads folder.
 3. Drag a file into file_action.
 4. Tap the key to open the radial wheel.
